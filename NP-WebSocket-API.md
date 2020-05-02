@@ -14,3 +14,7 @@ Updated for v1.7.8
 ### Server Time
 - Client should regularly request the server time with the [getServerTime message]() to keep the connection alive
   - Server will respond a [current server time message]() that should be memorized by the client for future outgoing messages
+
+// TODO: complete actions
+
+// TODO: write separate pages for message structures
